@@ -17,7 +17,7 @@ static void _print_arg(
     const char *example
 );
 
-static void _analize_help(void);
+static void _analyze_help(void);
 static void _devlist_help(void);
 static void _protolist_help(void);
 static void _scantree_help(void);
@@ -54,7 +54,7 @@ static void _print_arg(
     if (0 == strcmp(prefix_str, DEFAULT_CORNER)) printf("\n");
 }
 
-static void _analize_help(void) {
+static void _analyze_help(void) {
     _print_cmd(ANALYZE_COMMAND, ANALYZE_COMMAND_DESC);
 
     _print_arg(NUMBER_ARG, PACKET_AMOUNT_ARG_DESC, DEFAULT_SPACE, DEFAULT_PIPE, NUMBER_ARG_EG);
@@ -133,7 +133,7 @@ static void _save_help(void) {
 void execute_help(void) {
     printf("Default command format: " COMMAND_FORMAT "\n");
 
-    _analize_help();
+    _analyze_help();
     _print_help();
     _dissectors_help();
     _save_help();
